@@ -2,7 +2,7 @@
 - 👀 I’m interested in software testing.
 - 🌱 I’m currently learning rx java
 - 💞️ I’m looking to collaborate on test project for cpable of testing for front end and back both.
-- 📫 drop me a note to reach me at ketannvermaa@gmail.com
+- 📫 drop me a note to reach me at ketan.lkct@gmail.com
 
 <!---
 shwetket/shwetket is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
